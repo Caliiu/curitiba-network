@@ -21,7 +21,7 @@ BATTLEPASS_START = 1744165448 -- Timestamp de início do passe
 -----------------------------------------------------------------------------------------------------------------------------------------
 -- SERVERINFO
 -----------------------------------------------------------------------------------------------------------------------------------------
-Currency = "R$" -- Símbolo da moeda
+Currency = "$" -- Símbolo da moeda
 BaseMode = "steam" -- Identificador principal (pode ser "steam" ou "rockstar")
 LiberationMode = "Token" -- Método usado na whitelist (Token ou id)
 Whitelisted = true -- Ativa whitelist
@@ -137,7 +137,7 @@ Theme = { -- Configurações de tema do HUD, menus, notificações e chat
 			status = 10, -- [ Opções disponíveis: 1 a 12 ],
 			vehicle = 3 -- [ Opções disponíveis: 1,2,3 ]
 		},
-		logo = 75, -- tamanho da logo
+		logo = 120, -- tamanho da logo
 		percentage = true,
 		icons = "#FFFFFF",
 		nitro = "#f69d2a",
@@ -197,9 +197,9 @@ Theme = { -- Configurações de tema do HUD, menus, notificações e chat
 -----------------------------------------------------------------------------------------------------------------------------------------
 Groups = {
 	-- Administração
-	Prefeitura = {
+	Admin = {
 		Permission = {
-			Prefeitura = true
+			Admin = true
 		},
 		Hierarchy = { 
 			"Prefeito",

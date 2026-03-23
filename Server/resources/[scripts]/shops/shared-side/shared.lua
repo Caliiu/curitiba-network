@@ -123,10 +123,6 @@ Location = {
 		Coords = vec3(1650.11,4871.61,42.11),
 		Mode = "Pharmacy"
 	},{
-		Coords = vec3(487.93,-996.99,30.49),
-		Mode = "LSPD",
-		Circle = 0.1
-	},{
 		Coords = vec3(-628.79,-238.7,38.05),
 		Mode = "Miners"
 	},{
@@ -168,6 +164,17 @@ Location = {
 	},{
 		Coords = vec3(2340.7,3126.49,48.21),
 		Mode = "Dismantle"
+	},
+
+	-- Organizações
+	{
+		Coords = vec3(462.69,124.36,101.35),
+		Mode = "Rotam",
+		Circle = 0.1
+	},{
+		Coords = vec3(453.30,127.81,101.63),
+		Mode = "RPA",
+		Circle = 0.1
 	},
 
 	-- Loja de Roupas
@@ -505,10 +512,24 @@ List = {
 			emerald_pure = 75
 		}
 	},
-	LSPD = {
+	
+	-- Organizações
+	Rotam = {
 		Mode = "Buy",
 		Type = "Cash",
-		Permission = "Police",
+		Permission = "Rotam",
+		List = {
+			gsrkit = 25,
+			gdtkit = 25,
+			barrier = 25,
+			handcuff = 125,
+			spikestrips = 275
+		}
+	},
+	RPA = {
+		Mode = "Buy",
+		Type = "Cash",
+		Permission = "RPA",
 		List = {
 			gsrkit = 25,
 			gdtkit = 25,

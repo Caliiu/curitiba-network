@@ -1,2 +1,3 @@
 Server/artifacts/**
 Server/cache/**
+Server/db/**

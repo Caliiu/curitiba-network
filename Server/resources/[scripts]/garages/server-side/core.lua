@@ -66,9 +66,9 @@ local Garages = {
 	["41"] = { ["Name"] = "Paramedic", ["Permission"] = "Paramedic" },
 	["42"] = { ["Name"] = "Paramedic2", ["Permission"] = "Paramedic" },
 
-	-- Police
-	["51"] = { ["Name"] = "LSPDCars", ["Permission"] = "LSPD" },
-	["52"] = { ["Name"] = "LSPDHelicopters", ["Permission"] = "LSPD" },
+	-- Organizações
+	["51"] = { ["Name"] = "Rotam", ["Permission"] = "Rotam" },
+	["52"] = { ["Name"] = "RPA", ["Permission"] = "RPA" },
 	["53"] = { ["Name"] = "PRPDCars", ["Permission"] = "PRPD" },
 
 	-- Mechanic

@@ -18,8 +18,8 @@ local Animation = false
 -- CHESTS
 -----------------------------------------------------------------------------------------------------------------------------------------
 local Chests = {
-	{ Name = "LSPD", Coords = vec3(485.05,-999.46,30.48), Mode = "1" },
-	{ Name = "PRPD", Coords = vec3(385.47,800.39,189.80), Mode = "1" },
+	{ Name = "Rotam", Coords = vec3(463.66,127.02,101.08), Mode = "1" },
+	{ Name = "RPA", Coords = vec3(454.24,130.40,100.95), Mode = "1" },
 	{ Name = "Paramedic", Coords = vec3(306.64,-602.17,43.26), Mode = "2" },
 	{ Name = "Mechanic", Coords = vec3(951.95,-963.41,39.05), Mode = "3" },
 	{ Name = "BurgerShot", Coords = vec3(-1184.08,-900.96,14.02), Mode = "3" },
