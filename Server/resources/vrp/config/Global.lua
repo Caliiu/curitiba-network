@@ -42,12 +42,12 @@ LoginWarning = "<b>Ficamos felizes em ter você aqui!</b> Aproveite bastante, ma
 -----------------------------------------------------------------------------------------------------------------------------------------
 -- DISCORD
 -----------------------------------------------------------------------------------------------------------------------------------------
-DiscordBot = false -- Ativa integração com bot do Discord
+DiscordBot = true -- Ativa integração com bot do Discord
 DiscordToken = "" -- Token do bot
 -----------------------------------------------------------------------------------------------------------------------------------------
 -- CELLPHONE
 -----------------------------------------------------------------------------------------------------------------------------------------
-UsingLB = false -- Ativa integração com o LB Phone
+UsingLB = true -- Ativa integração com o LB Phone
 -----------------------------------------------------------------------------------------------------------------------------------------
 -- SPAWNCOORDS
 -----------------------------------------------------------------------------------------------------------------------------------------
@@ -73,19 +73,19 @@ TexturePack = {
 -----------------------------------------------------------------------------------------------------------------------------------------
 Theme = { -- Configurações de tema do HUD, menus, notificações e chat
 	shadow = true,
-	main = "#588b16",
+	main = "#009c55",
 	mainText = "#ffffff",
 	currency = Currency,
 	items = ListItem,
 	groups = Groups,
 
-	common = "#588b16",
+	common = "#009c55",
 	rare = "#6ac6c5",
 	epic = "#c66a75",
 	legendary = "#c6986a",
 	accept = {
 		letter = "#dcffe9",
-		background = "#588b16"
+		background = "#009c55"
 	},
 	reject = {
 		letter = "#ffe8e8",
@@ -144,7 +144,7 @@ Theme = { -- Configurações de tema do HUD, menus, notificações e chat
 		rpm = "#FFFFFF",
 		fuel = "#f94c54",
 		engine = "#ff4c55",
-		health = "#588b16",
+		health = "#009c55",
 		armor = "#A66FED",
 		hunger = "#F4B266",
 		thirst = "#7FC8F8",
@@ -155,7 +155,7 @@ Theme = { -- Configurações de tema do HUD, menus, notificações e chat
 		pointer = "#ef4444",
 		progress = {
 			background = "#FFFFFF",
-			circle = "#588b16",
+			circle = "#009c55",
 			letter = "#FFFFFF"
 		}
 	},
@@ -196,16 +196,25 @@ Theme = { -- Configurações de tema do HUD, menus, notificações e chat
 -- GROUPS
 -----------------------------------------------------------------------------------------------------------------------------------------
 Groups = {
-	Admin = {
+	-- Administração
+	Prefeitura = {
 		Permission = {
-			Admin = true
+			Prefeitura = true
 		},
-		Hierarchy = { "Administrador","Moderador","Suporte" },
-		Name = "Administradores",
+		Hierarchy = { 
+			"Prefeito",
+			"Vice-Prefeito",
+			"Chefe de Gabinete",
+			"Assessor",
+			"Secretário"
+		},
+		Name = "Prefeitura de Curitiba",
 		RejoinService = true,
 		Service = {},
 		Client = true
 	},
+
+	-- Vips
 	Ouro = {
 		Permission = {
 			Ouro = true
@@ -239,6 +248,8 @@ Groups = {
 		Service = {},
 		Block = true
 	},
+
+	-- Organizações
 	LSPD = {
 		Permission = {
 			LSPD = true
