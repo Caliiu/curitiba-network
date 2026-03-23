@@ -21,7 +21,7 @@ BATTLEPASS_START = 1744165448 -- Timestamp de início do passe
 -----------------------------------------------------------------------------------------------------------------------------------------
 -- SERVERINFO
 -----------------------------------------------------------------------------------------------------------------------------------------
-Currency = "$" -- Símbolo da moeda
+Currency = "R$" -- Símbolo da moeda
 BaseMode = "steam" -- Identificador principal (pode ser "steam" ou "rockstar")
 LiberationMode = "Token" -- Método usado na whitelist (Token ou id)
 Whitelisted = true -- Ativa whitelist
@@ -33,7 +33,7 @@ ShakeVehicleCamera = true -- Balançar a câmera do personagem quando bater o ve
 -- SERVER
 -----------------------------------------------------------------------------------------------------------------------------------------
 ServerLink = "https://hensa.site" -- Link exibido na whitelist
-ServerName = "Hensa" -- Nome do servidor
+ServerName = "Curitiba Network®" -- Nome do servidor
 -----------------------------------------------------------------------------------------------------------------------------------------
 -- TEXTS
 -----------------------------------------------------------------------------------------------------------------------------------------
