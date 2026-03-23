@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#000000" />
+        <meta name="description" content="LB Phone | Deep Web App" />
+        <title>Deep Web</title>
+
+        <!-- Poppins Font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+        
+        <!-- Tailwind CSS CDN -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+            tailwind.config = {
+                darkMode: 'class',
+                theme: {
+                    extend: {
+                        colors: {
+                            deepweb: {
+                                primary: '#8b0000',
+                                secondary: '#ff3b30',
+                                dark: '#0a0a0a',
+                                darker: '#050505',
+                                card: '#1a1a1a',
+                                border: '#2a2a2a',
+                            }
+                        },
+                        fontFamily: {
+                            poppins: ['Poppins', 'sans-serif'],
+                        }
+                    }
+                }
+            }
+        </script>
+      <script type="module" crossorigin src="./assets/main-D8Bq_J_j.js"></script>
+      <link rel="stylesheet" crossorigin href="./assets/main-n2EB1tL-.css">
+    </head>
+    <body>
+        <noscript>Você precisa habilitar JavaScript para executar este app.</noscript>
+        <div id="app"></div>
+        <script>
+          (function () {
+            function postNui(name, data) {
+              return fetch("https://lb-deepweb/" + name, {
+                method: "POST",
+                headers: { "Content-Type": "application/json; charset=UTF-8" },
+                body: JSON.stringify(data || {})
+              }).then(function (r) { try { return r.json() } catch (e) { return null } })
+                .catch(function () { return null });
+            }
+            function findButtonByText(text) {
+              var els = document.querySelectorAll("button, [role='button']");
+              for (var i = 0; i < els.length; i++) {
+                var t = (els[i].innerText || "").trim().toLowerCase();
+                if (t === text.toLowerCase()) return els[i];
+              }
+              return null;
+            }
+            function getClosestFormFields(btn) {
+              var root = btn.closest("div, form, section, article") || document;
+              var inputs = root.querySelectorAll("input, textarea");
+              var data = {};
+              var textareas = [];
+              var texts = [];
+              for (var i = 0; i < inputs.length; i++) {
+                var el = inputs[i];
+                var ph = (el.getAttribute("placeholder") || "").toLowerCase();
+                var val = (el.value || "").trim();
+                if (el.tagName === "TEXTAREA") textareas.push(el);
+                else texts.push(el);
+                if (!data.image && (ph.includes("http") || ph.includes("cdn.discordapp.com"))) data.image = val;
+                if (!data.title && (ph.includes("título") || ph.includes("titulo") || ph.includes("nome") || ph.includes("armas"))) data.title = val;
+                if (!data.price && (ph.includes("preço") || ph.includes("preco") || ph.includes("valor"))) data.price = val;
+              }
+              if (!data.description) {
+                if (textareas[0]) data.description = textareas[0].value.trim();
+              }
+              if (!data.title && texts[1]) data.title = texts[1].value.trim();
+              if (!data.price && texts[2]) data.price = texts[2].value.trim();
+              if (!data.description && textareas[0]) data.description = textareas[0].value.trim();
+              return data;
+            }
+            function attachHandler() {
+              var btn = findButtonByText("Publicar Anúncio") || findButtonByText("Publicar Anuncio") || findButtonByText("Publicar");
+              if (!btn || btn.__lbDeepwebBound) return;
+              btn.__lbDeepwebBound = true;
+              btn.addEventListener("click", function (ev) {
+                try {
+                  ev.stopPropagation();
+                } catch (e) {}
+                var fields = getClosestFormFields(btn);
+                var payload = {
+                  category: "mercado",
+                  title: fields.title || "",
+                  description: fields.description || "",
+                  price: parseInt(fields.price, 10) || 0,
+                  image: fields.image || ""
+                };
+                postNui("addAd", payload).then(function (res) {
+                  window.parent && window.parent.postMessage({
+                    action: "customApp:sendMessage",
+                    data: { identifier: "lb-app-deepweb", message: { type: "clearCache" } }
+                  }, "*");
+                });
+              }, true);
+            }
+            var obs = new MutationObserver(function () { attachHandler() });
+            obs.observe(document.documentElement, { childList: true, subtree: true });
+            attachHandler();
+          })();
+        </script>
+    </body>
+</html>
