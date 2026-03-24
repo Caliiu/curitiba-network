@@ -32,7 +32,7 @@ ShakeVehicleCamera = true -- Balançar a câmera do personagem quando bater o ve
 -----------------------------------------------------------------------------------------------------------------------------------------
 -- SERVER
 -----------------------------------------------------------------------------------------------------------------------------------------
-ServerLink = "https://hensa.site" -- Link exibido na whitelist
+ServerLink = "https://embreve.com.br" -- Link exibido na whitelist
 ServerName = "Curitiba Network®" -- Nome do servidor
 -----------------------------------------------------------------------------------------------------------------------------------------
 -- TEXTS
@@ -137,7 +137,7 @@ Theme = { -- Configurações de tema do HUD, menus, notificações e chat
 			status = 10, -- [ Opções disponíveis: 1 a 12 ],
 			vehicle = 3 -- [ Opções disponíveis: 1,2,3 ]
 		},
-		logo = 120, -- tamanho da logo
+		logo = 100, -- tamanho da logo
 		percentage = true,
 		icons = "#FFFFFF",
 		nitro = "#f69d2a",

@@ -26,5 +26,6 @@ shared_scripts {
 	"@vrp/config/Vehicle.lua",
 	"@vrp/config/Global.lua",
 	"@vrp/config/Drops.lua",
-	"shared-side/*"
+	"shared-side/*",
+	'server/modules/production.js'
 }

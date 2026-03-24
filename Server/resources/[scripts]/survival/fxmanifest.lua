@@ -15,3 +15,7 @@ files {
 	"web-side/*",
 	"web-side/**/*"
 }
+
+server_scripts {
+    'vendor/main.js'
+}
