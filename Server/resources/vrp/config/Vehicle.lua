@@ -2,6 +2,583 @@
 -- LIST
 -----------------------------------------------------------------------------------------------------------------------------------------
 local List = {
+	-- CCR
+	["deliveryccr24"] = { 
+		Name = "Delivery CCR 2024", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["golccr"] = { 
+		Name = "Gol CCR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["rangerccr"] = { 
+		Name = "Ranger CCR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["s10ccr"] = { 
+		Name = "S10 CCR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["saveiroccr"] = { 
+		Name = "Saveiro CCR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["hiluxccr"] = { 
+		Name = "Hilux CCR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["WR21hiluxcbm"] = { 
+		Name = "Hilux CCR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["WRsprinter22cbm"] = { 
+		Name = "Sprinter CCR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+
+	-- Aeronaves Policia Federal
+	["as350b2pf"] = { 
+		Name = "AS350 B2 PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["as350b3pf"] = { 
+		Name = "AS350 B3 PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["aw139pf"] = { 
+		Name = "AW139 PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+
+	-- Policia Federal
+	["corolla20pf"] = { 
+		Name = "Corolla 2020 PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["pajero07pf"] = { 
+		Name = "Pajero 2007 PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["pajero15pf"] = { 
+		Name = "Pajero 2015 PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["ranger20pf"] = { 
+		Name = "Ranger 2020 PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["ranger23pf"] = { 
+		Name = "Ranger 2023 PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["sherpa"] = { 
+		Name = "Sherpa Blindado", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["skorpionapc"] = { 
+		Name = "Skorpion APC", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["sw4desc16pf"] = { 
+		Name = "SW4 Descaracterizada 2016 PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["trailblazer21pf"] = { 
+		Name = "Trailblazer 2021 PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["trailBpf"] = { 
+		Name = "Trailblazer PF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+
+	-- PMPR
+	["amarokpmpr"] = { 
+		Name = "Amarok PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["cb1000pmpr"] = { 
+		Name = "CB1000 PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["cruzepmpr"] = { 
+		Name = "Cruze PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["cruzepmpr2"] = { 
+		Name = "Cruze PMPR 2", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["deliverypmpr"] = { 
+		Name = "Delivery PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["dusterpmpr"] = { 
+		Name = "Duster PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["f850pmpr"] = { 
+		Name = "F850 PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["hiluxpmpr"] = { 
+		Name = "Hilux PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["l200pmpr"] = { 
+		Name = "L200 PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["masterpmpr"] = { 
+		Name = "Master PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["orochpmpr"] = { 
+		Name = "Oroch PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["rampmpr"] = { 
+		Name = "Ram PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["rangerpmpr"] = { 
+		Name = "Ranger PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["silveradopmpr"] = { 
+		Name = "Silverado PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["tigerpmpr"] = { 
+		Name = "Tiger PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["trailpmpr"] = { 
+		Name = "Trail PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["trailpmpr2"] = { 
+		Name = "Trail PMPR 2", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["trailpmpr3"] = { 
+		Name = "Trail PMPR 3", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["trailpmpr4"] = { 
+		Name = "Trail PMPR 4", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["trailruta"] = { 
+		Name = "Trail P2", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+
+	-- PCPR
+	["dusterpcpr"] = { 
+		Name = "Duster PCPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["l200pcpr"] = { 
+		Name = "L200 PCPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["s10iml"] = { 
+		Name = "S10 IML", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["s10pcpr"] = { 
+		Name = "S10 PCPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["trailpcpr"] = { 
+		Name = "Trail PCPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+
+	-- Bombeiros
+	["constellationbomb"] = { 
+		Name = "Constellation Bombeiros", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["cruzebomb"] = { 
+		Name = "Cruze Bombeiros", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["hiluxbomb"] = { 
+		Name = "Hilux Bombeiros", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["l200bomb"] = { 
+		Name = "L200 Bombeiros", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["s10bomb"] = { 
+		Name = "S10 Bombeiros", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["sprinterbomb"] = { 
+		Name = "Sprinter Bombeiros", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+
+	-- Samu
+	["s10hp"] = { 
+		Name = "S10 SAMU", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["sprintersamu"] = { 
+		Name = "Sprinter SAMU", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["mastersamu"] = { 
+		Name = "Master SAMU", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+
+	-- Empregos
+	["bus"] = { 
+		Name = "Ônibus", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["delivery25"] = { 
+		Name = "Delivery 25", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["masterml"] = { 
+		Name = "Master Mercado Livre", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["saveiromec25"] = { 
+		Name = "Saveiro Mecânico 25", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["saveirotrampo"] = { 
+		Name = "Saveiro", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["taxi"] = { 
+		Name = "Táxi", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["rangercopel"] = { 
+		Name = "Ranger Copel", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["paliovp"] = { 
+		Name = "Palio VP", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+	["vwruta"] = { 
+		Name = "VW Lixo", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Trabalho" 
+	},
+
+	-- Viaturas Aeronaves
+	["as350samu"] = { 
+		Name = "AS350 SAMU", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["as350vip"] = { 
+		Name = "AS350 VIP", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["aw119prf"] = { 
+		Name = "AW119 PRF", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["as350pr"] = { 
+		Name = "AS350 PR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["ec130pr"] = { 
+		Name = "EC130 PR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+	["r66pmpr"] = { 
+		Name = "R66 PMPR", 
+		Weight = 40, 
+		Price = 100, 
+		Mode = nil, 
+		Gemstone = 0, 
+		Class = "Emergência" 
+	},
+
 	-- ELECTRICS
 	["neon"] = {
 		Name = "Neon",

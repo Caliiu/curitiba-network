@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600&family=Great+Vibes&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Rubik', sans-serif !important;
+}
+
+body {
+  height: 100vh;
+  display: none;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 4.5rem;
+  overflow: hidden;
+}
+
+/* 🔥 RG FUNDO */
+.bg-main svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.25;
+  filter: blur(0.3px) contrast(1.05);
+  pointer-events: none;
+}
+
+/* 📦 CONTEÚDO */
+.identity-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  gap: 1.25rem;
+  position: relative;
+  z-index: 2;
+  animation: fadeIn 0.35s ease-in-out;
+}
+
+/* 👤 PERFIL */
+.profile-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar-wrapper {
+  width: 7rem;
+  height: 7rem;
+  border-radius: 50%;
+  border: 0.2rem solid #773ae7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(160deg, #1a1a1f 0%, #0d0d10 100%);
+  position: relative;
+}
+
+.avatar-wrapper::before {
+  content: '';
+  position: absolute;
+  top: -0.3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2rem;
+  height: 0.4rem;
+  background: #773ae7;
+  border-radius: 0.2rem;
+}
+
+#avatar {
+  width: 6.2rem;
+  height: 6.2rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* 👤 NOME + ID */
+.player-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.player-name {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.player-id {
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.4rem;
+  background: linear-gradient(135deg, #773ae7, #9f55fa);
+}
+
+/* 📋 INFOS */
+.details-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.infos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background: rgba(53, 52, 59, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.info h6 {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.info p {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  max-width: 8rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.coins {
+  color: #9f82fd !important;
+}
+
+/* ✍️ ASSINATURA SVG */
+#rg_assinatura_path {
+  stroke: #000;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: round;
+  opacity: 0.9;
+}
+
+/* 🎬 ANIMAÇÃO */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(0.7rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 RESPONSIVO */
+@media (max-width: 1280px) {
+  .bg-main {
+    width: 20rem;
+  }
+}

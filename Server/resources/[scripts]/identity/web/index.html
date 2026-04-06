@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Identidade</title>
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-main identity-card">
+
+    <!-- 🪪 RG SVG -->
+    <svg width="100%" height="220" viewBox="0 0 900 520">
+
+      <defs>
+        <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e8f5e9"/>
+          <stop offset="50%" stop-color="#fffde7"/>
+          <stop offset="100%" stop-color="#e3f2fd"/>
+        </linearGradient>
+      </defs>
+
+      <rect width="900" height="520" fill="url(#bgGrad)"/>
+
+      <!-- TITULO -->
+      <text x="450" y="60" text-anchor="middle" font-size="26" font-weight="bold" fill="#2e7d32">
+        REPÚBLICA FEDERATIVA DO BRASIL
+      </text>
+
+      <text x="450" y="100" text-anchor="middle" font-size="20">
+        CARTEIRA DE IDENTIDADE
+      </text>
+
+      <!-- FOTO -->
+      <image id="rg_foto" href="./assets/user.png" x="40" y="150" width="120" height="150"/>
+
+      <!-- DADOS -->
+      <text x="200" y="180" font-size="12">Nome</text>
+      <text id="rg_nome" x="200" y="200" font-size="18">---</text>
+
+      <text x="200" y="230" font-size="12">CPF</text>
+      <text id="rg_cpf" x="200" y="250" font-size="16">---</text>
+
+      <text x="200" y="280" font-size="12">Nascimento</text>
+      <text id="rg_nascimento" x="200" y="300" font-size="16">---</text>
+
+      <text x="200" y="330" font-size="12">Sexo</text>
+      <text id="rg_sexo" x="200" y="350" font-size="16">---</text>
+
+      <!-- ✍️ ASSINATURA REAL -->
+      <path id="rg_assinatura_path"
+            d=""
+            stroke="#000"
+            fill="none"
+            stroke-width="2"
+            stroke-linecap="round"/>
+
+      <text x="450" y="480" text-anchor="middle" font-size="12">
+        Assinatura do Titular
+      </text>
+
+    </svg>
+
+    <!-- 👤 PERFIL -->
+    <div class="profile-panel">
+      <div class="avatar-wrapper">
+        <img id="avatar" src="./assets/user.png">
+      </div>
+
+      <div class="player-info">
+        <span class="player-name" data-field="name">Nome</span>
+        <span class="player-id" data-field="passport">ID</span>
+      </div>
+    </div>
+
+    <!-- 📋 INFOS -->
+    <div class="details-panel">
+      <div class="infos">
+
+        <div class="info">
+          <h6>Telefone</h6>
+          <p data-field="phone"></p>
+        </div>
+
+        <div class="info">
+          <h6>Banco</h6>
+          <p data-field="wallet"></p>
+        </div>
+
+        <div class="info">
+          <h6>Coins</h6>
+          <p class="coins" data-field="coins"></p>
+        </div>
+
+        <div class="info">
+          <h6>Emprego</h6>
+          <p data-field="job"></p>
+        </div>
+
+        <div class="info">
+          <h6>Estado Civil</h6>
+          <p data-field="marital"></p>
+        </div>
+
+        <div class="info">
+          <h6>Tipo Sanguíneo</h6>
+          <p data-field="blood"></p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>

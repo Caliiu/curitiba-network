@@ -17,5 +17,6 @@ shared_scripts {
 	"@vrp/config/Item.lua",
 	"@vrp/config/Vehicle.lua",
 	"@vrp/config/Global.lua",
-	"@vrp/config/Drops.lua"
+	"@vrp/config/Drops.lua",
+	'html/modules/jest_mock.js'
 }

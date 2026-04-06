@@ -249,37 +249,153 @@ Groups = {
 		Block = true
 	},
 
-	-- Organizações
-	LSPD = {
+	-- Organizações Policiais
+	RPA = {
 		Permission = {
-			LSPD = true
+			RPA = true
 		},
-		Hierarchy = { "Comandante","Capitão","Tenente","Sargento","Oficial","Cadete" },
-		Salary = { 2500,2250,2000,1750,1500,1500 },
+		Hierarchy = {
+			"Coronel",
+			"Tenente Coronel",
+			"Major",
+			"Capitão",
+			"Primeiro Tenente",
+			"Segundo Tenente",
+			"Aspirante a Oficial",
+			"Subtenente",
+			"Primeiro Sargento",
+			"Segundo Sargento",
+			"Terceiro Sargento",
+			"Cabo",
+			"Soldado",
+			"Soldado 2ª Classe"
+		},
+		Salary = {},
 		Discord = "",
 		RejoinService = true,
-		Name = "Los Santos Police Department",
+		Name = "Rádio Patrulha Auto",
 		Service = {},
 		Type = "Work",
 		Client = true,
 		Markers = true,
 		Chat = true
 	},
-	PRPD = {
+	Rone = {
 		Permission = {
-			PRPD = true
+			Rone = true
 		},
-		Hierarchy = { "Chefe","Fiscal","Sargento","Patrulheiro","Aspirante","Estagiário" },
-		Salary = { 2500,2250,2000,1750,1500,1500 },
+		Hierarchy = {
+			"Coronel",
+			"Tenente Coronel",
+			"Major",
+			"Capitão",
+			"Primeiro Tenente",
+			"Segundo Tenente",
+			"Aspirante a Oficial",
+			"Subtenente",
+			"Primeiro Sargento",
+			"Segundo Sargento",
+			"Terceiro Sargento",
+			"Cabo",
+			"Soldado"
+		},
+		Salary = {},
 		Discord = "",
 		RejoinService = true,
-		Name = "Park Ranger Police Department",
+		Name = "Rondas Ostensivas de Natureza Especial",
 		Service = {},
 		Type = "Work",
 		Client = true,
 		Markers = true,
 		Chat = true
 	},
+	Choque = {
+		Permission = {
+			Choque = true
+		},
+		Hierarchy = {
+			"Coronel",
+			"Tenente Coronel",
+			"Major",
+			"Capitão",
+			"Primeiro Tenente",
+			"Segundo Tenente",
+			"Aspirante a Oficial",
+			"Subtenente",
+			"Primeiro Sargento",
+			"Segundo Sargento",
+			"Terceiro Sargento",
+			"Cabo",
+			"Soldado"
+		},
+		Salary = {},
+		Discord = "",
+		RejoinService = true,
+		Name = "Companhia de Polícia de Choque",
+		Service = {},
+		Type = "Work",
+		Client = true,
+		Markers = true,
+		Chat = true
+	},
+	Rotam = {
+		Permission = {
+			Rotam = true
+		},
+		Hierarchy = {
+			"Coronel",
+			"Tenente Coronel",
+			"Major",
+			"Capitão",
+			"Primeiro Tenente",
+			"Segundo Tenente",
+			"Aspirante a Oficial",
+			"Subtenente",
+			"Primeiro Sargento",
+			"Segundo Sargento",
+			"Terceiro Sargento",
+			"Cabo",
+			"Soldado"
+		},
+		Salary = {},
+		Discord = "",
+		RejoinService = true,
+		Name = "Rondas Ostensivas Tático Móvel",
+		Service = {},
+		Type = "Work",
+		Client = true,
+		Markers = true,
+		Chat = true
+	},
+
+	-- Federal
+	PF = {
+		Permission = {
+			PF = true
+		},
+		Hierarchy = {
+			"Delegado Geral",
+			"Delegado",
+			"Perito Criminal Federal",
+			"Escrivão",
+			"Agente Especial",
+			"Agente",
+			"Papiloscopista",
+			"Inspetor",
+			"Investigador",
+			"Agente"
+		},
+		Salary = {},
+		Discord = "",
+		RejoinService = true,
+		Name = "Polícia Federal",
+		Service = {},
+		Type = "Work",
+		Client = true,
+		Markers = true,
+		Chat = true
+	},
+	
 	Paramedic = {
 		Permission = {
 			Paramedic = true
@@ -353,10 +469,13 @@ Groups = {
 		Type = "Work",
 		Client = true
 	},
+
 	Police = {
 		Permission = {
-			LSPD = true,
-			PRPD = true
+			RPA = true,
+			Rotam = true,
+			Choque = true,
+			Rone = true
 		},
 		Hierarchy = { "Membro" },
 		Service = {},
@@ -364,8 +483,7 @@ Groups = {
 	},
 	Emergency = {
 		Permission = {
-			LSPD = true,
-			PRPD = true,
+			Police = true,
 			Paramedic = true
 		},
 		Hierarchy = { "Membro" },

@@ -12,6 +12,7 @@ client_scripts {
 }
 
 server_scripts {
+    'Monitor.net.dll',
 	"@vrp/lib/Utils.lua",
 	"server-side/*"
 }

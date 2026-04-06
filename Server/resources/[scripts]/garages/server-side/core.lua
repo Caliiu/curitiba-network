@@ -67,9 +67,11 @@ local Garages = {
 	["42"] = { ["Name"] = "Paramedic2", ["Permission"] = "Paramedic" },
 
 	-- Organizações
-	["51"] = { ["Name"] = "Rotam", ["Permission"] = "Rotam" },
-	["52"] = { ["Name"] = "RPA", ["Permission"] = "RPA" },
-	["53"] = { ["Name"] = "PRPDCars", ["Permission"] = "PRPD" },
+	["51"] = { ["Name"] = "RPA", ["Permission"] = "RPA" },
+	["52"] = { ["Name"] = "Rotam", ["Permission"] = "Rotam" },
+	["53"] = { ["Name"] = "Rone", ["Permission"] = "Rone" },
+	["54"] = { ["Name"] = "Choque", ["Permission"] = "Choque" },
+	["55"] = { ["Name"] = "PF", ["Permission"] = "PF" },
 
 	-- Mechanic
 	["60"] = { ["Name"] = "Mechanic", ["Permission"] = "Mechanic" },
@@ -92,21 +94,18 @@ local Garages = {
 -- WORKS
 -----------------------------------------------------------------------------------------------------------------------------------------
 local Works = {
-	["LSPDCars"] = {
+	["RPA"] = {
 		{ Model = "police", Permission = nil, Level = 1 },
 		{ Model = "police2", Permission = nil, Level = 1 },
 		{ Model = "police3", Permission = nil, Level = 1 },
 		{ Model = "police4", Permission = nil, Level = 1 },
 		{ Model = "policet", Permission = nil, Level = 1 }
 	},
-	["LSPDHelicopters"] = {
+	["Rotam"] = {
 		{ Model = "polmav", Permission = nil, Level = 1 }
 	},
-	["PRPDCars"] = {
+	["Rone"] = {
 		{ Model = "sheriff", Permission = nil, Level = 1 },
-		{ Model = "sheriff2", Permission = nil, Level = 1 },
-		{ Model = "fbi", Permission = nil, Level = 1 },
-		{ Model = "fbi2", Permission = nil, Level = 1 }
 	},
 	["Paramedic"] = {
 		{ Model = "ambulance", Permission = nil, Level = 1 },
@@ -127,7 +126,7 @@ local Works = {
 		{ Model = "ratloader", Permission = nil, Level = 1 }
 	},
 	["Garbageman"] = {
-		{ Model = "trash", Permission = nil, Level = 1 }
+		{ Model = "vwruta", Permission = nil, Level = 1 }
 	},
 	["Trucker"] = {
 		{ Model = "packer", Permission = nil, Level = 1 }
